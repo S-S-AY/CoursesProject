@@ -10,10 +10,6 @@ namespace CoursesProject.Controllers
     public class CoursesController : ControllerBase
     {
 
-
-
-
-
         [HttpGet]
         public IEnumerable<Course> GetCourses()
         {
@@ -24,9 +20,11 @@ namespace CoursesProject.Controllers
                 new Course (3, "Math", "Math cource" )
             };
 
-            
+           
+
             return courses;
            
         }
-}
+
+    }
 }
